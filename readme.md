@@ -20,7 +20,7 @@ Com o Grid Designer, você desenha diretamente no canvas — como se estivesse u
    Clique e arraste para criar blocos no canvas.
 
 2. 🧠 **Atribuição de função:**  
-   Ao soltar o mouse, uma janela permite definir o nome da área (`produto`, `descrição`, `valor`, `botão`, `img`) e o tipo de elemento (`div`, `section`, etc).
+   Ao soltar o mouse, uma janela permite definir o nome da área (`produto`, `descrição`, `valor`, `botão`, `img`) e o tipo de elemento (`tag`, `classe`ou `id`).
 
 3. 🧬 **Geração de código:**  
    O HTML e o CSS Grid são gerados automaticamente e atualizados em tempo real.
